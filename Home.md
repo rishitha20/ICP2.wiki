@@ -1,5 +1,7 @@
 ## NAME : RISHITHA BOBBA
 ## CLASS ID: 4
+### TEAM MATE NAME:  DUY HONG
+### CLASS ID : 16
 ## OBJECTIVE: 
 To get weather details of that particular place when statecode and cityname are given.
 ### INPUT PARAMETERS
