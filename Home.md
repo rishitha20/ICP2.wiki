@@ -1,3 +1,4 @@
+## NAME : RISHITHA BOBBA
 ## CLASS ID: 4
 ## OBJECTIVE: 
 To get weather details of that particular place when statecode and cityname are given.
@@ -13,10 +14,17 @@ To get weather details of that particular place when statecode and cityname are 
 
 ![](https://github.com/rishitha20/ICP2/blob/master/Capture1.PNG?raw=true)
 
+### INPUT SCREEN 
+
+![](https://github.com/rishitha20/ICP2/blob/master/input.PNG?raw=true)
 
 ### OUTPUT
 
+![](https://github.com/rishitha20/ICP2/blob/master/output1.PNG?raw=true)
 
+
+
+![](https://github.com/rishitha20/ICP2/blob/master/output2.PNG?raw=true)
 
 
 ### REFERENCES
